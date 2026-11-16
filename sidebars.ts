@@ -72,6 +72,15 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Minecraft',
+          collapsed: true,
+          items: [
+            'luatools/minecraft/server',
+            'luatools/minecraft/modpack',
+          ],
+        },
+        {
+          type: 'category',
           label: 'FAQ',
           collapsed: false,
           items: [
